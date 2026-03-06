@@ -7,7 +7,6 @@
 ## 🖥️ Screenshots
 
 ![Tokenizer Output](LexiParse%20Tools%20Images/Screenshot%202026-03-06%20191534.png)
-![Parse Tree](LexiParse%20Tools%20Images/Screenshot%202026-03-06%20191609.png)
 
 ---
 

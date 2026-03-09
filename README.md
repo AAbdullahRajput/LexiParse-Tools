@@ -77,7 +77,7 @@ py "LexiParse Tool.py"
 4. Click **Check Syntax** to detect basic syntax errors
 5. Click **Generate Parse Tree** to view a mock tree structure
 6. Click **Load File** to open a `.c`, `.cpp`, or `.txt` file
-7. Click **Copy Tokens** to copy the token list to clipboard
+7. Click **Copy Tokens** to copy the token list to the clipboard
 
 ---
 
